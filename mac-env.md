@@ -23,16 +23,35 @@
 
 大学ドキュメント: http://www.mrcl.dendai.ac.jp/soe/sm18/index.html
 
-ポイント
-
 * カラープリンター、カラープロッター(大判用)がある
 * カラープリンタードライバーは[ここ(ApeosPort-IV C2275)](https://www.fujixerox.co.jp/download/apeosport/5_c7780/mac1010/prt/)
 * カラープロッタードライバーは [ここ(HP Designjet T790ps 44inch)](http://h20566.www2.hp.com/hpsc/swd/public/readIndex?sp4ts.oid=5053938&lang=ja-jp&cc=jp)
 
+![add](https://cloud.githubusercontent.com/assets/2284908/25063470/01d27d38-2220-11e7-8968-c3b8d21b5689.png)
+
+※ ドキュメントではドライバ選択で "FX ApeosPort-IV C2275 v..." を選ぶように書かれているが、2017年現在 (Mac OS 10.12.4) ドライバ名が「FX Print Driver for Mac OS X v1.5」表示されている？
+
+* URL
+  * ポイント印刷: `smb://tprtsvr01.prt.ms.dendai.ac.jp/Printer_1`
+  * 厳禁印刷　　: `smb://tprtsvr01.prt.ms.dendai.ac.jp/Cash_Printer_1`
+
+
+印刷時手順
+1. プリント実行
+2. 認証ウィンドウ
+  * User: `term;学籍番号` (ex. `term;12fi999` など
+  * Pass: パスワード
+3. プリンタに行って出力操作
+
+[→プリンタースポット](/Chart Sheet)
+
+TODO: カラープロッタ手順
+
+# NAS接続
+TODO
 
 # ユーザ端末
 PC教室(1号館4階)が7部屋あり自由開放されています。(授業で使われていることもあります。)
 
-# NAS接続
 
 ユーザ端末: http://www.mrcl.dendai.ac.jp/soe/sm02/index.html
