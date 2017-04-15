@@ -5,7 +5,7 @@
 * [Wi-Fi接続設定](mac-env#wifi-接続)
 * [プリンター設定](mac-env#プリンター設定)
 * [NAS利用設定](mac-env#NAS利用設定)
-* [Windows 環境が臨時で必要な場合](mac-env#windows)
+* [Windows 環境が臨時で必要な場合](mac-env#ユーザ端末)
 
 ## 使うべきサービス
 
