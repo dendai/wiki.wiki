@@ -15,4 +15,6 @@ TODO 大学ライセンス
 
 ## 手助け
 
+TODO Tex
+
 TODO
