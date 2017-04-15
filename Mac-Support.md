@@ -2,8 +2,9 @@
 
 ## [環境構築](mac-env)
 
-* [無線LAN接続](mac-env#wifi)
-* [プリンター](mac-env#printer)
+* [Wi-Fi接続設定](mac-env#wifi-接続)
+* [プリンター設定](mac-env#プリンター設定)
+* [NAS利用設定](mac-env#NAS利用設定)
 * [Windows 環境が臨時で必要な場合](mac-env#windows)
 
 ## 使うべきサービス
