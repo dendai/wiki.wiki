@@ -6,8 +6,6 @@
 * [プリンター](mac-env#printer)
 * [Windows 環境が臨時で必要な場合](mac-env#windows)
 
-ユーザ端末: http://www.mrcl.dendai.ac.jp/soe/sm02/index.html
-
 ## 使うべきサービス
 
 ## 手助け
