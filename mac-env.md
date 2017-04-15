@@ -50,24 +50,22 @@ TODO: カラープロッタ手順
 # NAS利用設定
 
 概要
-* nas002 授業フォルダ(講義資料、課題提出先)
 * nas001 ユーザホームフォルダ(学生用自由ストレージ、スキャナ利用時のデータ保存先)
+* nas002 授業フォルダ(講義資料、課題提出先)
 
 設定
 * Finder で ⌘+K
 
-
 ||URL|
 |---|---|
-|ユーザホームフォルダ|smb://nas001.term.usmc.dendai.ac.jp/home/student/`[入学年度]`/`[学籍番号]`|
-|授業フォルダ|smb://nas002.term.usmc.dendai.ac.jp/|
+|ホーム|smb://nas001.term.usmc.dendai.ac.jp/home/student/`[入学年度]`/`[学籍番号]`|
+|授業|smb://nas002.term.usmc.dendai.ac.jp/|
 
 よく使うディレクトリはパスを全部入力して左の[+]ボタンでブックマークしておくと、一発でアクセスできるので楽
+
 (ex. `smb://nas002.term.usmc.dendai.ac.jp/授業用ワークスペース/千住キャンパス/前期/未来科学部/②情報メディア学科`
 
 大学ドキュメント: http://www.mrcl.dendai.ac.jp/soe/sm02/MacOSX_folder_access_guide.pdf
-
-ユーザ
 
 # ユーザ端末
 PC教室(1号館4階)が7部屋あり自由開放されています。(授業で使われていることもあります。)
