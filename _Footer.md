@@ -6,4 +6,4 @@ mail: hiro@cps.im.dendai.ac.jp
 
 ↓ TDU Slack の #mac-support チャンネルでチャットサポートも受け付けています。
 
-https://tdu-atom.slack.com/signup
+https://tdu-atom.slack.com/signup (学番メールで登録)
