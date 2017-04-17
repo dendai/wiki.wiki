@@ -7,6 +7,5 @@
  * [✉️ メール](https://webmail.dendai.ac.jp/ms/cgi-bin/index.cgi)
 
 # [Mac Support](Mac-Support)
-* 本学環境設定、授業に関係してくるツール郡など
-
-# チートシート
+* 本学のための設定
+* 必須のツール
