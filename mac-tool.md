@@ -1,0 +1,43 @@
+
+## 入れるべき
+PC 環境に必須になってくるリスト。それぞれ最新の動向からどのアプリケーションを使うか選ぶべき。
+
+### クリップボードツール
+![fullscreen_2017_04_17_12_55](https://cloud.githubusercontent.com/assets/2284908/25078402/5f2beaa2-236d-11e7-8859-b11063445bea.png)
+コピーした履歴を取り出す
+
+* Alfredの付属機能: 絞り込みやリセットなども使える。
+
+
+### エディタ
+ソースコードをいじることが多くなってくるのでコーディングに対応したエディタが必要。
+
+
+* Atom, SublimeText, Vim など
+
+### スクリーンショットツール
+* デフォルト: Command + Shift + 5 デフォルトで使える
+* Skitch: メモなど
+
+![create_new_page_ _dendai_wiki_wiki](https://cloud.githubusercontent.com/assets/2284908/25078809/869451ca-2371-11e7-8f69-b0e3e93cede5.png)
+
+
+
+### 使いこみたい人への道しるべ
+* メールツール: GMail と Inbox を使え。学番メールは転送設定
+* キーバインドツール: Better Touch Tool(有料)
+* デザイン: Sketch(有料)
+* チャット: Slack
+
+## 授業に関係してくるツール郡
+
+|アプリ|概略|備考|
+|---|---|---|
+|[Dia](http://dia-installer.de/download/macosx.html.en)|構成図描画編集ツール|2年 オブジェクト指向で必須 [動かない時](http://linkis.com/srcgcks.blog.jp/arch/o6mkI)|
+
+## エンジニア志望の人への道しるべ
+* git, GitHub, zsh, はてブ
+
+### 学生向けプラン
+* [GitHub Education](https://education.github.com/)
+* Skitch
