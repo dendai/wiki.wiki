@@ -13,7 +13,7 @@ PC 環境に必須になってくるリスト。それぞれ最新の動向か�
 ### エディタ
 ソースコードをいじることが多くなってくるのでコーディングに対応したエディタが必要。
 
-* Atom
+* Atom: おすすめ
 * Visual Studio Code
 * JetBrains
 * Vim
@@ -21,12 +21,12 @@ PC 環境に必須になってくるリスト。それぞれ最新の動向か�
 
 ### スクリーンショットツール
 * デフォルト: Command + Shift + 5 デフォルトで使える
-* Skitch: メモなど
+* Skitch: メモやマーカーの挿入ができて便利
 
 ![create_new_page_ _dendai_wiki_wiki](https://cloud.githubusercontent.com/assets/2284908/25078809/869451ca-2371-11e7-8f69-b0e3e93cede5.png)
 
 ### ターミナル
-* iTerm2
+* iTerm2: 使え
 
 ### 使いこみたい人への道しるべ
 * メールツール: GMail と Inbox を使え。学番メールは転送設定
@@ -47,4 +47,3 @@ TODO
 
 ### 学生向けプラン
 * [GitHub Education](https://education.github.com/)
-* Skitch
