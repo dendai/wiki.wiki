@@ -15,7 +15,6 @@ PC 環境に必須になってくるリスト。それぞれ最新の動向か�
 
 * Atom: おすすめ
 * Visual Studio Code
-* JetBrains
 * Vim
 
 #### プロジェクトなどは IDE も考えるべき
