@@ -11,14 +11,7 @@
 
 * [入れるべきツール](mac-tool#入れるべきもの)
 * [授業に関するツール](mac-tool#授業に関するツール)
-* [エンジニア志望への道標](mac-tool#エンジニア志望の人への道しるべ)
-TODO: 利用可能大学ライセンス
-
-|||
-|---|---|
-||Office for Mac|https://www.cck.dendai.ac.jp/media/mss/wah.html|
-
-
+* [エンジニア志望への道しるべ](mac-tool#エンジニア志望の人への道しるべ)
 
 
 
@@ -31,3 +24,6 @@ TODO: Dual boot(Windows, Linux)
 ## このドキュメントに関するサポート
 実空間コンピューティング研究室 高橋洸人 16fmi18
 mail: hiro@cps.im.dendai.ac.jp
+
+↓ TDU Slack の #mac-support チャンネルでチャットサポートも受け付けています。
+https://tdu-atom.slack.com/signup
